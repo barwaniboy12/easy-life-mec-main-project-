@@ -1,0 +1,116 @@
+/* Only the new section is affected. Existing admin styles are reused. */
+.admin-container .admin-bookings {
+  margin-top: 30px;
+}
+.admin-container .admin-bookings .filter-buttons {
+  gap: 8px;
+  margin: 20px 0 12px;
+}
+.admin-container .admin-bookings .filter-button {
+  padding: 9px 14px;
+}
+.admin-container .admin-bookings .admin-booking-row {
+  padding: 20px 5px;
+  border-bottom: 1px solid #e5edf3;
+}
+.admin-container .admin-bookings .admin-booking-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+.admin-container .admin-bookings .admin-booking-top .account-details p {
+  line-height: 1.5;
+}
+.admin-container .admin-bookings .admin-booking-date {
+  color: #31536b;
+}
+.admin-container .admin-bookings .admin-booking-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+}
+.admin-container .admin-bookings .admin-booking-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: #e8f4fc;
+  color: #1681dc;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.admin-container .admin-bookings .admin-booking-status.pending {
+  background: #fff5d6;
+  color: #916800;
+}
+.admin-container .admin-bookings .admin-booking-status.accepted,
+.admin-container .admin-bookings .admin-booking-status.completed {
+  background: #e6f7ed;
+  color: #16814a;
+}
+.admin-container .admin-bookings .admin-booking-status.cancelled,
+.admin-container .admin-bookings .admin-booking-status.rejected {
+  background: #fff0f0;
+  color: #c54040;
+}
+.admin-container .admin-bookings .admin-booking-details {
+  margin-top: 12px;
+  color: #31536b;
+  font-size: 13px;
+}
+.admin-container .admin-bookings .admin-booking-details summary {
+  color: #1681dc;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 5px 0;
+}
+.admin-container .admin-bookings .admin-booking-info {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 10px;
+  padding: 14px 16px;
+  border: 1px solid #e5edf3;
+  border-radius: 7px;
+  background: #f7fbff;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+.admin-container .admin-bookings .admin-booking-description {
+  grid-column: 1 / -1;
+  white-space: pre-wrap;
+}
+.admin-container .admin-bookings .admin-booking-message {
+  padding: 12px 15px;
+  margin: 12px 0;
+  background: #e6f7ed;
+  color: #16814a;
+  border: 1px solid #bce8cc;
+  border-radius: 7px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.admin-container .admin-bookings .admin-booking-error {
+  background: #fff0f0;
+  color: #a83232;
+  border-color: #ffd1d1;
+}
+.admin-container .admin-bookings button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+@media (max-width: 550px) {
+  .admin-container .admin-bookings .admin-booking-top {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .admin-container .admin-bookings .admin-booking-actions {
+    justify-content: flex-start;
+  }
+  .admin-container .admin-bookings .admin-booking-info {
+    grid-template-columns: 1fr;
+  }
+}

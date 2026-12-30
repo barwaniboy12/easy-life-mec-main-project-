@@ -1,0 +1,393 @@
+/* Services Page */
+
+.services-page {
+  position: relative;
+  background: #ffffff;
+  padding: 60px 24px 80px;
+  min-height: calc(100vh - 86px);
+}
+
+.services-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.services-container h1 {
+  font-size: 34px;
+  color: #18324e;
+  margin: 0 0 12px;
+}
+
+.services-subtitle {
+  font-size: 15px;
+  color: #718096;
+  margin: 0 0 45px;
+}
+
+/* Service Grid */
+
+.all-services-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* Service Cards */
+
+.service-detail-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 15px;
+  background: #ffffff;
+  border: 1px solid #e0edf7;
+  border-radius: 22px;
+  box-shadow: 0 8px 24px rgba(31, 91, 135, 0.06);
+}
+
+.service-work-photo {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.service-detail-icon {
+  width: 78px;
+  height: 78px;
+  display: grid;
+  place-items: center;
+  background: #eaf6ff;
+  color: #168bd0;
+  border-radius: 22px;
+  margin-bottom: 20px;
+}
+
+.service-detail-card h2 {
+  font-size: 17px;
+  color: #18324e;
+  font-weight: 700;
+  min-height: 44px;
+  margin: 0 0 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.service-divider {
+  width: 100%;
+  height: 1px;
+  background: #e0edf7;
+  margin-bottom: 18px;
+}
+
+/* Sub-services */
+
+.sub-services {
+  list-style: none;
+  width: 100%;
+  padding: 0;
+  margin: 0 0 25px;
+  text-align: left;
+  display: grid;
+  gap: 13px;
+}
+
+.sub-services li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: #52677c;
+  line-height: 1.5;
+}
+
+.sub-services li svg {
+  color: #168bd0;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Book Now Button */
+
+.book-now-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  border: 1px solid #91d4ff;
+  border-radius: 999px;
+  background: #b9e5ff;
+  color: #18324e;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.service-detail-card .book-now-button {
+  width: 100%;
+  margin-top: auto;
+}
+
+.book-now-button:hover {
+  background: #80ceff;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1100px) {
+  .all-services-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 750px) {
+  .all-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .services-container h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 450px) {
+  .all-services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Task Application Page */
+
+.booking-page {
+  position: relative;
+  background: #ffffff;
+  min-height: calc(100vh - 86px);
+  padding: 55px 20px 80px;
+}
+
+.booking-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.booking-container h1 {
+  font-size: 32px;
+  color: #18324e;
+  margin: 0 0 25px;
+}
+
+/* Selected Service */
+
+.selected-service {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.selected-service-icon {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  background: #eaf6ff;
+  color: #168bd0;
+  border-radius: 15px;
+  flex-shrink: 0;
+}
+
+.selected-service h2 {
+  font-size: 23px;
+  color: #18324e;
+  margin: 0;
+}
+
+.booking-subtitle {
+  font-size: 15px;
+  color: #718096;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Form Sections */
+
+.booking-card {
+  background: #ffffff;
+  border: 1px solid #e0edf7;
+  border-radius: 12px;
+  padding: 28px;
+  margin-bottom: 22px;
+  box-shadow: 0 5px 20px rgba(31, 91, 135, 0.05);
+}
+
+.booking-card h3 {
+  font-size: 20px;
+  color: #18324e;
+  margin: 0 0 25px;
+}
+
+/* Form Fields */
+
+.booking-field {
+  margin-bottom: 20px;
+  min-width: 0;
+}
+
+.booking-field label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #263c57;
+  margin-bottom: 9px;
+}
+
+.booking-field input,
+.booking-field textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #d5e3ed;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #18324e;
+  outline: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.booking-field input:focus,
+.booking-field textarea:focus {
+  border-color: #168bd0;
+  box-shadow: 0 0 0 3px rgba(22, 139, 208, 0.1);
+}
+
+.booking-field textarea {
+  resize: vertical;
+}
+
+.booking-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* Task Size Options */
+
+.task-size-options {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-size-options legend {
+  color: #263c57;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.task-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px;
+  border: 1px solid #e0edf7;
+  border-radius: 5px;
+  margin-bottom: 12px;
+  color: #263c57;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.task-option:hover {
+  background: #f4faff;
+}
+
+.task-option input {
+  accent-color: #168bd0;
+  cursor: pointer;
+}
+
+/* Photo Upload */
+
+.booking-field input[type="file"] {
+  background: #f7fbff;
+  cursor: pointer;
+}
+
+.booking-field input[type="file"]::file-selector-button {
+  background: #b9e5ff;
+  color: #18324e;
+  border: 1px solid #91d4ff;
+  border-radius: 5px;
+  padding: 10px 15px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.photo-help {
+  font-size: 12px;
+  color: #718096;
+  margin-top: 8px;
+}
+
+/* Find Workers Button */
+
+.find-workers-button {
+  width: 100%;
+  padding: 15px;
+  background: #b9e5ff;
+  border: 1px solid #91d4ff;
+  border-radius: 999px;
+  color: #18324e;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.find-workers-button:hover {
+  background: #80ceff;
+}
+
+.booking-message {
+  text-align: center;
+  color: #31536b;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 650px) {
+  .booking-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .booking-card {
+    padding: 20px;
+  }
+
+  .booking-container h1 {
+    font-size: 26px;
+  }
+
+  .selected-service h2 {
+    font-size: 19px;
+  }
+}

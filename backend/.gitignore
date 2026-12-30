@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+private_uploads/
+.local_django_secret
+.env*
+*.sqlite3

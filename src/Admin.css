@@ -1,0 +1,393 @@
+/* Admin page */
+
+.admin-container,
+.admin-container * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.admin-container {
+  width: 100%;
+  min-height: calc(100vh - 86px);
+  padding: 55px 20px;
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.admin-container .admin-content {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.admin-container .admin-heading {
+  margin-bottom: 30px;
+}
+
+.admin-container .admin-heading h1 {
+  font-size: 32px;
+  color: #17476b;
+  margin-bottom: 10px;
+}
+
+.admin-container .admin-heading p {
+  color: #718797;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Account filters */
+
+.admin-container .filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.admin-container .filter-button {
+  padding: 11px 21px;
+  border: 1px solid #a9d9f0;
+  border-radius: 30px;
+  background: #fff;
+  color: #31536b;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.admin-container .filter-button:hover {
+  background: #e5f5ff;
+}
+
+.admin-container .filter-button.active-filter {
+  background: #1681dc;
+  color: #fff;
+  border-color: #1681dc;
+}
+
+/* Registered accounts */
+
+.admin-container .accounts-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 8px 30px rgba(36, 104, 157, 0.1);
+}
+
+.admin-container .accounts-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e5edf3;
+}
+
+.admin-container .accounts-header h2 {
+  font-size: 19px;
+  color: #17476b;
+}
+
+.admin-container .accounts-header span {
+  background: #e8f4fc;
+  color: #1681dc;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.admin-container .account-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 19px 5px;
+  border-bottom: 1px solid #e5edf3;
+}
+
+.admin-container .account-avatar {
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+  border-radius: 50%;
+  background: #e8f4fc;
+  color: #1681dc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.admin-container .account-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-container .account-details h3 {
+  color: #17476b;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.admin-container .account-details p {
+  color: #718797;
+  font-size: 13px;
+  margin-bottom: 5px;
+  overflow-wrap: anywhere;
+}
+
+.admin-container .account-details span {
+  color: #1681dc;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.admin-container .account-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+/* Edit and Delete buttons */
+
+.admin-container .edit-button,
+.admin-container .delete-button {
+  padding: 9px 15px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.admin-container .edit-button {
+  background: #e8f4fc;
+  border: 1px solid #b9e5fa;
+  color: #1681dc;
+}
+
+.admin-container .edit-button:hover {
+  background: #d3edfc;
+}
+
+.admin-container .delete-button {
+  background: #fff0f0;
+  border: 1px solid #ffd1d1;
+  color: #dc5555;
+}
+
+.admin-container .delete-button:hover {
+  background: #ffe0e0;
+}
+
+.admin-container .empty-message {
+  text-align: center;
+  padding: 45px 10px;
+  color: #718797;
+  font-size: 14px;
+}
+
+/* Pagination */
+
+.admin-container .pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding-top: 22px;
+}
+
+.admin-container .pagination p {
+  color: #718797;
+  font-size: 12px;
+}
+
+.admin-container .pagination-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-container .pagination-buttons button {
+  padding: 9px 13px;
+  border: 1px solid #a9d9f0;
+  border-radius: 7px;
+  background: #fff;
+  color: #1681dc;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.admin-container .pagination-buttons button:hover:not(:disabled) {
+  background: #e8f4fc;
+}
+
+.admin-container button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.admin-container .pagination-buttons span {
+  font-size: 12px;
+  color: #31536b;
+  font-weight: bold;
+}
+
+/* Edit account modal */
+
+.admin-container .modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  background: rgba(18, 49, 70, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.admin-container .edit-modal {
+  width: 100%;
+  max-width: 440px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.admin-container .edit-modal h2 {
+  color: #17476b;
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.admin-container .edit-modal > p {
+  color: #718797;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.admin-container .edit-modal .form-group {
+  margin-bottom: 18px;
+}
+
+.admin-container .edit-modal .form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #31536b;
+}
+
+.admin-container .edit-modal .form-group input,
+.admin-container .edit-modal .form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d5e3ed;
+  border-radius: 7px;
+  outline: none;
+  background: #fff;
+  font-size: 14px;
+  color: #183b56;
+}
+
+.admin-container .edit-modal .form-group input:focus,
+.admin-container .edit-modal .form-group select:focus {
+  border-color: #1681dc;
+  box-shadow: 0 0 0 3px rgba(22, 129, 220, 0.1);
+}
+
+.admin-container .modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.admin-container .cancel-button,
+.admin-container .save-button {
+  padding: 11px 17px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.admin-container .cancel-button {
+  background: #fff;
+  border: 1px solid #d5e3ed;
+  color: #60798b;
+}
+
+.admin-container .save-button {
+  background: #1681dc;
+  border: 1px solid #1681dc;
+  color: #fff;
+}
+
+.admin-container .save-button:hover {
+  background: #0868bb;
+}
+
+/* Responsive design */
+
+@media (max-width: 800px) {
+  .admin-container {
+    padding: 40px 18px;
+  }
+}
+
+@media (max-width: 650px) {
+  .admin-container {
+    min-height: calc(100vh - 125px);
+  }
+}
+
+@media (max-width: 550px) {
+  .admin-container .admin-heading h1 {
+    font-size: 26px;
+  }
+
+  .admin-container .accounts-card {
+    padding: 17px;
+  }
+
+  .admin-container .account-row {
+    flex-wrap: wrap;
+  }
+
+  .admin-container .account-details {
+    flex-basis: calc(100% - 65px);
+  }
+
+  .admin-container .account-actions {
+    margin-left: 60px;
+  }
+
+  .admin-container .pagination {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .admin-container .edit-modal {
+    padding: 23px;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-container .filter-buttons {
+    gap: 8px;
+  }
+
+  .admin-container .filter-button {
+    padding: 9px 13px;
+    font-size: 12px;
+  }
+}

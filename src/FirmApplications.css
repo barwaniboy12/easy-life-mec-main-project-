@@ -1,0 +1,103 @@
+.firm-application {
+  border-bottom: 1px solid #e5edf3;
+}
+
+.firm-application:last-child {
+  border-bottom: none;
+}
+
+.firm-application .account-row {
+  border-bottom: none;
+}
+
+.firm-application-details {
+  padding: 0 10px 20px 65px;
+  font-size: 14px;
+  color: #31536b;
+}
+
+.firm-application-details summary {
+  color: #1681dc;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.firm-information {
+  background: #f7fbff;
+  padding: 20px;
+  border: 1px solid #e5edf3;
+  border-radius: 7px;
+  margin-top: 15px;
+  overflow-wrap: anywhere;
+}
+
+.firm-information p {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.firm-information p:last-child {
+  margin-bottom: 0;
+}
+
+.firm-document-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.firm-document-links a {
+  text-decoration: none;
+}
+
+.firm-review-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.firm-review-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 550px) {
+  .firm-application-details {
+    padding-left: 5px;
+  }
+}
+.firm-application-details {
+  padding-top: 15px;
+  padding-bottom: 20px;
+}
+
+.firm-application-details summary {
+  margin-bottom: 15px;
+}
+
+.firm-information {
+  padding: 20px;
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+
+.firm-information p {
+  margin-bottom: 15px;
+}
+
+.firm-document-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.firm-review-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}

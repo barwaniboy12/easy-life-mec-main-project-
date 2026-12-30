@@ -1,0 +1,148 @@
+/* Scoped styles only: the existing navbar, footer and other pages stay unchanged. */
+.el-legal-page {
+  padding: 50px 24px 70px;
+  min-height: calc(100vh - 86px);
+  position: relative;
+  background: #fff;
+}
+
+.el-legal-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 36px 42px;
+  background: #fff;
+  border: 1px solid #e0edf7;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(36, 104, 157, 0.08);
+  color: #31536b;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.el-legal-heading {
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e5edf3;
+}
+
+.el-legal-heading h1 {
+  font-size: 30px;
+  line-height: 1.25;
+  margin: 0 0 8px;
+  color: #17476b;
+}
+
+.el-legal-heading p {
+  font-size: 13px;
+  color: #60798b;
+  margin: 0;
+}
+
+.el-legal-notice {
+  padding: 15px 18px;
+  background: #eaf6ff;
+  border: 1px solid #b9e5ff;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 26px;
+}
+
+.el-legal-notice strong {
+  color: #17476b;
+}
+
+.el-legal-notice p {
+  margin: 5px 0 0;
+}
+
+.el-legal-section {
+  padding: 20px 0;
+  border-bottom: 1px solid #e5edf3;
+}
+
+.el-legal-section h2 {
+  font-size: 19px;
+  line-height: 1.4;
+  margin: 0 0 10px;
+  color: #17476b;
+}
+
+.el-legal-section p,
+.el-legal-section li {
+  font-size: 14px;
+}
+
+.el-legal-section p {
+  margin: 0 0 10px;
+}
+
+.el-legal-section p:last-child {
+  margin-bottom: 0;
+}
+
+.el-legal-section ul {
+  padding-left: 22px;
+  margin: 8px 0 14px;
+}
+
+.el-legal-section li {
+  margin: 5px 0;
+}
+
+.el-legal-content a {
+  color: #087cbd;
+  text-decoration: underline;
+}
+
+.el-legal-navigation {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.el-legal-navigation a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  padding: 10px 20px;
+  background: #b9e5ff;
+  border: 1px solid #91d4ff;
+  border-radius: 999px;
+  color: #10243a;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.el-legal-navigation a:hover {
+  background: #80ceff;
+}
+
+.el-legal-content a:focus-visible {
+  outline: 3px solid #168bd0;
+  outline-offset: 3px;
+}
+
+@media (max-width: 650px) {
+  .el-legal-page {
+    padding: 24px 16px 40px;
+  }
+
+  .el-legal-content {
+    padding: 24px 20px;
+  }
+
+  .el-legal-heading h1 {
+    font-size: 25px;
+  }
+
+  .el-legal-section h2 {
+    font-size: 17px;
+  }
+}
